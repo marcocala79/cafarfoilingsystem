@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { useI18n } from "@/i18n/LanguageProvider";
-import cafarLogo from "@/assets/cafar-logo.png";
+import cafarLogo from "@/assets/cafar-logo.svg";
 
 export const Navbar = () => {
   const { t, lang, otherLang, otherPath, homePath } = useI18n();
@@ -73,10 +73,10 @@ export const Navbar = () => {
           >
             <img
               src={cafarLogo}
-              alt="CAFAR"
-              width={733}
-              height={134}
-              className="h-7 md:h-8 w-auto"
+              alt="CAFAR — Canting Foiling Arm"
+              width={1774}
+              height={420}
+              className="h-9 md:h-10 w-auto"
             />
           </button>
 
