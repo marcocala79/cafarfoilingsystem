@@ -8,6 +8,7 @@ export const Footer = () => {
   const navigate = useNavigate();
   const privacyPath = lang === "it" ? "/it/privacy" : "/privacy";
   const simulatorPath = lang === "it" ? "/it/simulatore" : "/simulator";
+  const quotePath = lang === "it" ? "/it/preventivo" : "/quote";
   const isHome = pathname === "/" || pathname === "/it" || pathname === "/it/";
 
   // The sections live on the home page: from any other route we navigate there with a hash.
@@ -55,6 +56,11 @@ export const Footer = () => {
               <li>
                 <Link to={simulatorPath} className="hover:text-background transition-colors">
                   {t.footer.simulator}
+                </Link>
+              </li>
+              <li>
+                <Link to={quotePath} className="hover:text-background transition-colors">
+                  {t.footer.quote}
                 </Link>
               </li>
             </ul>

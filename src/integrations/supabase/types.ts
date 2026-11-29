@@ -87,6 +87,54 @@ export type Database = {
         }
         Relationships: []
       }
+      quote_requests: {
+        Row: {
+          boat: string
+          contact_type: string
+          created_at: string
+          email: string
+          first_name: string
+          id: string
+          interest: string
+          lang: string | null
+          last_name: string
+          message: string
+          notified_at: string | null
+          phone: string | null
+          source: string | null
+        }
+        Insert: {
+          boat: string
+          contact_type: string
+          created_at?: string
+          email: string
+          first_name: string
+          id?: string
+          interest: string
+          lang?: string | null
+          last_name: string
+          message: string
+          notified_at?: string | null
+          phone?: string | null
+          source?: string | null
+        }
+        Update: {
+          boat?: string
+          contact_type?: string
+          created_at?: string
+          email?: string
+          first_name?: string
+          id?: string
+          interest?: string
+          lang?: string | null
+          last_name?: string
+          message?: string
+          notified_at?: string | null
+          phone?: string | null
+          source?: string | null
+        }
+        Relationships: []
+      }
       simulator_leads: {
         Row: {
           contact_type: string
@@ -126,6 +174,30 @@ export type Database = {
           notified_at?: string | null
           page?: string | null
           source?: string | null
+        }
+        Relationships: []
+      }
+      simulator_usage: {
+        Row: {
+          created_at: string
+          ip: string
+          seconds_used: number
+          unlocked: boolean
+          updated_at: string
+        }
+        Insert: {
+          created_at?: string
+          ip: string
+          seconds_used?: number
+          unlocked?: boolean
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          ip?: string
+          seconds_used?: number
+          unlocked?: boolean
+          updated_at?: string
         }
         Relationships: []
       }

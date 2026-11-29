@@ -22,6 +22,7 @@ const ROUTES: { en: string; it: string }[] = [
   { en: "/", it: "/it" },
   { en: "/privacy", it: "/it/privacy" },
   { en: "/simulator", it: "/it/simulatore" },
+  { en: "/quote", it: "/it/preventivo" },
 ];
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

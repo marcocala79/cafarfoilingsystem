@@ -33,13 +33,14 @@ const CONTENT: Record<"en" | "it", Content> = {
         body: [
           "We only collect the data you voluntarily provide through our forms. Contact form: name, email address, company/organization (optional) and the content of your message.",
           "CAFAR simulator unlock form (on /simulator and /it/simulatore): first name, last name, the type of contact you select (press, skipper, boatyard, designer, organization, enthusiast), email address and your message. All of these fields are required to unlock the full simulator, together with the consent box.",
+          "Quote & preorder form (on /quote and /it/preventivo): first name, last name, the type of contact you select (owner, skipper, boatyard, designer, organization, other), email address, phone number (optional), details about your boat (class / LOA), the type of request (quote, preorder, VPP study) and your message, together with the consent box.",
           "We do not collect special categories of data. Analytics cookies are only set if you accept them in the cookie banner.",
         ],
       },
       {
         heading: "3. Why we process it (purpose and legal basis)",
         body: [
-          "Your data is used solely to respond to your enquiry, to give you access to the full CAFAR simulator, and to contact you with commercial or technical information about the CAFAR system — including possible collaboration, partnership or licensing opportunities.",
+          "Your data is used solely to respond to your enquiry, to give you access to the full CAFAR simulator, to prepare quotes and manage preorders and VPP studies for your boat, and to contact you with commercial or technical information about the CAFAR system — including possible collaboration, partnership or licensing opportunities.",
           "We do not use your data for profiling or automated decision-making, we do not send newsletters you have not asked for, and we never sell or share it with third parties other than the processors listed below.",
           "The legal basis is your consent (Art. 6(1)(a) GDPR), given by ticking the consent box, and/or the taking of pre-contractual steps at your request (Art. 6(1)(b) GDPR).",
         ],
@@ -55,7 +56,7 @@ const CONTENT: Record<"en" | "it", Content> = {
         heading: "5. How long we keep it",
         body: [
           "We keep contact submissions only for the time needed to handle your request and any resulting relationship, after which the data is deleted or anonymized.",
-          "Simulator unlock requests are stored in our Supabase database for a maximum of 24 months from the last contact, then deleted — sooner if you ask us to.",
+          "Simulator unlock requests and quote / preorder requests are stored in our Supabase database for a maximum of 24 months from the last contact, then deleted — sooner if you ask us to.",
         ],
       },
       {
@@ -100,13 +101,14 @@ const CONTENT: Record<"en" | "it", Content> = {
         body: [
           "Raccogliamo esclusivamente i dati che fornisci volontariamente tramite i nostri moduli. Modulo di contatto: nome, indirizzo email, azienda/organizzazione (facoltativo) e il contenuto del messaggio.",
           "Modulo di sblocco del simulatore CAFAR (su /simulator e /it/simulatore): nome, cognome, tipo di contatto che selezioni (stampa, skipper, cantiere, progettista, organizzazione, appassionato), indirizzo email e messaggio. Tutti questi campi sono obbligatori per sbloccare il simulatore completo, insieme alla casella di consenso.",
+          "Modulo preventivo e preordine (su /quote e /it/preventivo): nome, cognome, tipo di contatto che selezioni (armatore, skipper, cantiere, progettista, organizzazione, altro), indirizzo email, numero di telefono (facoltativo), informazioni sulla tua barca (classe / LOA), il tipo di richiesta (preventivo, preordine, studio VPP) e il messaggio, insieme alla casella di consenso.",
           "Non raccogliamo categorie particolari di dati. I cookie statistici vengono installati solo se li accetti tramite il banner dei cookie.",
         ],
       },
       {
         heading: "3. Perché li trattiamo (finalità e base giuridica)",
         body: [
-          "I tuoi dati sono utilizzati unicamente per rispondere alla tua richiesta, per darti accesso al simulatore CAFAR completo e per ricontattarti con informazioni commerciali o tecniche sul sistema CAFAR — comprese eventuali opportunità di collaborazione, partnership o licensing.",
+          "I tuoi dati sono utilizzati unicamente per rispondere alla tua richiesta, per darti accesso al simulatore CAFAR completo, per preparare preventivi e gestire preordini e studi VPP sulla tua barca, e per ricontattarti con informazioni commerciali o tecniche sul sistema CAFAR — comprese eventuali opportunità di collaborazione, partnership o licensing.",
           "Non usiamo i tuoi dati per profilazione o decisioni automatizzate, non inviamo newsletter che non hai richiesto e non li vendiamo né comunichiamo a terzi diversi dai responsabili indicati qui sotto.",
           "La base giuridica è il tuo consenso (art. 6, par. 1, lett. a GDPR), prestato spuntando l'apposita casella, e/o l'esecuzione di misure precontrattuali su tua richiesta (art. 6, par. 1, lett. b GDPR).",
         ],
@@ -122,7 +124,7 @@ const CONTENT: Record<"en" | "it", Content> = {
         heading: "5. Per quanto tempo li conserviamo",
         body: [
           "Conserviamo i messaggi ricevuti solo per il tempo necessario a gestire la tua richiesta e l'eventuale rapporto che ne deriva, dopodiché i dati vengono cancellati o anonimizzati.",
-          "Le richieste di sblocco del simulatore sono conservate nel nostro database Supabase per un massimo di 24 mesi dall'ultimo contatto, poi cancellate — prima, se ce lo chiedi.",
+          "Le richieste di sblocco del simulatore e le richieste di preventivo / preordine sono conservate nel nostro database Supabase per un massimo di 24 mesi dall'ultimo contatto, poi cancellate — prima, se ce lo chiedi.",
         ],
       },
       {

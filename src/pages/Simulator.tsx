@@ -15,6 +15,7 @@ const Simulator = () => {
   const c = t.sim;
   const canonical = lang === "it" ? `${SITE_URL}/it/simulatore` : `${SITE_URL}/simulator`;
   const simSrc = lang === "it" ? "/sim/index.html?lang=it" : "/sim/index.html?lang=en";
+  const quotePath = lang === "it" ? "/it/preventivo" : "/quote";
 
   return (
     <div className="min-h-screen relative">
@@ -81,6 +82,13 @@ const Simulator = () => {
                 />
               </div>
               <p className="text-sm text-muted-foreground text-center mt-4">{c.hint}</p>
+
+              {/* Cross-CTA to the quote / preorder page */}
+              <div className="text-center mt-6">
+                <Button asChild size="lg" variant="outline" className="border-accent/40 text-foreground hover:bg-accent/10">
+                  <Link to={quotePath}>{c.quoteCta}</Link>
+                </Button>
+              </div>
             </div>
           </section>
 

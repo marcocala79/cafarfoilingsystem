@@ -55,8 +55,27 @@ export interface Dict {
     mobileNotice: string;
     cards: { title: string; description: string }[];
     vppTitle: string; vppText: string; vppCta: string;
+    quoteCta: string;
   };
-  footer: { tagline: string; navHeading: string; project: string; how: string; apps: string; simulator: string; rights: string };
+  quote: {
+    meta: { title: string; description: string };
+    eyebrow: string; heading: string; subtitle: string;
+    steps: { title: string; description: string }[];
+    form: {
+      firstName: string; lastName: string;
+      contactType: string; contactTypes: { value: string; label: string }[];
+      email: string; phone: string;
+      boat: string; boatPh: string;
+      interest: string; interests: { value: string; label: string }[];
+      message: string; messagePh: string;
+      selectPlaceholder: string;
+      consent: string; consentLink: string; consentRequired: string;
+      errRequired: string; errEmail: string;
+      submit: string; sending: string;
+      successTitle: string; successMsg: string; errTitle: string; errMsg: string;
+    };
+  };
+  footer: { tagline: string; navHeading: string; project: string; how: string; apps: string; simulator: string; quote: string; rights: string };
 }
 
 export const translations: Record<Lang, Dict> = {
@@ -435,7 +454,7 @@ export const translations: Record<Lang, Dict> = {
     },
     partner: {
       eyebrow: "Partnership",
-      heading: "Let's Build the Future of Foiling.",
+      heading: "Let's build the future of foiling.",
       intro:
         "We're looking for bold partners — shipyards, sailors, racing teams, investors and innovators — ready to push sailing and hydrofoil design forward.",
       reasons: [
@@ -522,6 +541,72 @@ export const translations: Record<Lang, Dict> = {
       vppText:
         "We can run the complete VPP on your polars and your hull sections, with the CAFAR foil sized for your project.",
       vppCta: "Talk to us",
+      quoteCta: "Want CAFAR on your boat? Quote & preorder →",
+    },
+    quote: {
+      meta: {
+        title: "Quote & Preorder | CAFAR Canting Foil Arm System",
+        description:
+          "Put the patented CAFAR canting foil arm on your boat. Request a quote, a preorder slot or a full VPP study on your own hull. We reply within 48 hours.",
+      },
+      eyebrow: "Quote & preorder",
+      heading: "Put CAFAR on your boat",
+      subtitle:
+        "A quote, a preorder slot or a full VPP study on your own hull — tell us about your boat and we'll take it from there.",
+      steps: [
+        {
+          title: "1 · Tell us about the boat",
+          description:
+            "Class, LOA and your goals — plus your polars and hull sections if you have them. The more you share, the sharper the proposal.",
+        },
+        {
+          title: "2 · We analyse it with the full CAFAR VPP",
+          description:
+            "We size the CAFAR canting foil arm for your hull and run the complete VPP to estimate the real gains for your boat.",
+        },
+        {
+          title: "3 · You get a proposal",
+          description:
+            "A tailored proposal with a quote or a preorder slot, so you know the numbers and the timeline before you commit.",
+        },
+      ],
+      form: {
+        firstName: "First name",
+        lastName: "Last name",
+        contactType: "You are",
+        contactTypes: [
+          { value: "armatore", label: "Owner" },
+          { value: "skipper", label: "Skipper" },
+          { value: "cantiere", label: "Boatyard" },
+          { value: "progettista", label: "Designer / naval architect" },
+          { value: "organizzazione", label: "Organisation / team" },
+          { value: "altro", label: "Other" },
+        ],
+        email: "Email",
+        phone: "Phone (optional)",
+        boat: "Boat / class / LOA",
+        boatPh: "e.g. Mini 6.50, Class40, IMOCA, 40ft cruiser…",
+        interest: "I'm interested in",
+        interests: [
+          { value: "preventivo", label: "A quote" },
+          { value: "preordine", label: "A preorder" },
+          { value: "studio-vpp", label: "A VPP study on my boat" },
+        ],
+        message: "Message",
+        messagePh: "Tell us about your boat, your project and what you'd like from CAFAR…",
+        selectPlaceholder: "Select…",
+        consent: "I have read and accept the",
+        consentLink: "Privacy Policy",
+        consentRequired: "Please accept the Privacy Policy to continue.",
+        errRequired: "Please fill in all required fields.",
+        errEmail: "Please enter a valid email address.",
+        submit: "Send request",
+        sending: "Sending...",
+        successTitle: "Request sent!",
+        successMsg: "Thanks — we'll get back to you within 48 hours.",
+        errTitle: "Error",
+        errMsg: "Could not send your request. Please try again.",
+      },
     },
     footer: {
       tagline:
@@ -531,6 +616,7 @@ export const translations: Record<Lang, Dict> = {
       how: "How It Works",
       apps: "Applications",
       simulator: "Simulator",
+      quote: "Quote & preorder",
       rights: "© 2026 CAFAR Technology. All rights reserved.",
     },
   },
@@ -996,6 +1082,72 @@ export const translations: Record<Lang, Dict> = {
       vppText:
         "Possiamo far girare il VPP completo sulle tue polari e sulle sezioni della tua carena, con il foil CAFAR dimensionato sul tuo progetto.",
       vppCta: "Scrivici",
+      quoteCta: "Vuoi CAFAR sulla tua barca? Preventivo e preordine →",
+    },
+    quote: {
+      meta: {
+        title: "Preventivo e Preordine | CAFAR Canting Foil Arm System",
+        description:
+          "Porta il braccio di foil basculante CAFAR brevettato sulla tua barca. Richiedi un preventivo, uno slot di preordine o uno studio VPP completo sulla tua carena. Rispondiamo entro 48 ore.",
+      },
+      eyebrow: "Preventivo e preordine",
+      heading: "Porta CAFAR sulla tua barca",
+      subtitle:
+        "Un preventivo, uno slot di preordine o uno studio VPP completo sulla tua carena — raccontaci la tua barca e pensiamo a tutto noi.",
+      steps: [
+        {
+          title: "1 · Raccontaci la barca",
+          description:
+            "Classe, LOA e i tuoi obiettivi — con polari e sezioni di carena, se le hai. Più dettagli ci dai, più precisa sarà la proposta.",
+        },
+        {
+          title: "2 · La analizziamo con il VPP completo CAFAR",
+          description:
+            "Dimensioniamo il braccio di foil basculante CAFAR sulla tua carena e facciamo girare il VPP completo per stimare i guadagni reali per la tua barca.",
+        },
+        {
+          title: "3 · Ricevi una proposta",
+          description:
+            "Una proposta su misura con preventivo o slot di preordine: numeri e tempistiche chiari prima di qualsiasi impegno.",
+        },
+      ],
+      form: {
+        firstName: "Nome",
+        lastName: "Cognome",
+        contactType: "Sei",
+        contactTypes: [
+          { value: "armatore", label: "Armatore" },
+          { value: "skipper", label: "Skipper" },
+          { value: "cantiere", label: "Cantiere" },
+          { value: "progettista", label: "Progettista / naval architect" },
+          { value: "organizzazione", label: "Organizzazione / team" },
+          { value: "altro", label: "Altro" },
+        ],
+        email: "Email",
+        phone: "Telefono (facoltativo)",
+        boat: "Barca / classe / LOA",
+        boatPh: "es. Mini 6.50, Class40, IMOCA, crociera 12m…",
+        interest: "Sono interessato a",
+        interests: [
+          { value: "preventivo", label: "Un preventivo" },
+          { value: "preordine", label: "Un preordine" },
+          { value: "studio-vpp", label: "Uno studio VPP sulla mia barca" },
+        ],
+        message: "Messaggio",
+        messagePh: "Raccontaci la tua barca, il tuo progetto e cosa vorresti da CAFAR…",
+        selectPlaceholder: "Seleziona…",
+        consent: "Ho letto e accetto la",
+        consentLink: "Privacy Policy",
+        consentRequired: "Accetta la Privacy Policy per continuare.",
+        errRequired: "Compila tutti i campi obbligatori.",
+        errEmail: "Inserisci un indirizzo email valido.",
+        submit: "Invia richiesta",
+        sending: "Invio in corso...",
+        successTitle: "Richiesta inviata!",
+        successMsg: "Grazie — ti rispondiamo entro 48 ore.",
+        errTitle: "Errore",
+        errMsg: "Invio della richiesta non riuscito. Riprova.",
+      },
     },
     footer: {
       tagline:
@@ -1005,6 +1157,7 @@ export const translations: Record<Lang, Dict> = {
       how: "Come Funziona",
       apps: "Applicazioni",
       simulator: "Simulatore",
+      quote: "Preventivo e preordine",
       rights: "© 2026 CAFAR Technology. Tutti i diritti riservati.",
     },
   },
