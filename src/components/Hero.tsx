@@ -60,7 +60,10 @@ export const Hero = () => {
           </div>
 
           <h1 className="mb-2 tracking-tight">
-            <span className="block text-4xl sm:text-5xl md:text-6xl font-bold text-primary-foreground">
+            <span
+              className="block text-4xl sm:text-5xl md:text-6xl text-primary-foreground"
+              style={{ fontFamily: "'Michroma', sans-serif", fontWeight: 400, letterSpacing: "0.02em" }}
+            >
               CAFAR
             </span>
             <span className="block mt-1 text-lg sm:text-xl md:text-2xl text-primary-foreground/90 font-light">
