@@ -53,6 +53,7 @@ export interface Dict {
     meta: { title: string; description: string };
     eyebrow: string; heading: string; subtitle: string; iframeTitle: string; hint: string;
     mobileNotice: string; fullscreen: string;
+    beta: { label: string; notice: string };
     cards: { title: string; description: string }[];
     vppTitle: string; vppText: string; vppCta: string;
     quoteCta: string;
@@ -539,6 +540,11 @@ export const translations: Record<Lang, Dict> = {
       mobileNotice:
         "This is not a game but a realistic simulator: for the best experience we recommend using it from a desktop browser.",
       fullscreen: "Full screen",
+      beta: {
+        label: "Beta version",
+        notice:
+          "If you spot a bug or something that could be improved or fixed, please let us know. Thank you.",
+      },
       vppTitle: "Want it on your own boat?",
       vppText:
         "We can run the complete VPP on your polars and your hull sections, with the CAFAR foil sized for your project.",
@@ -1082,6 +1088,11 @@ export const translations: Record<Lang, Dict> = {
       mobileNotice:
         "Questo non è un gioco ma un simulatore realistico: per un utilizzo ottimale ti consigliamo di usarlo dal browser di un computer.",
       fullscreen: "Schermo intero",
+      beta: {
+        label: "Versione beta",
+        notice:
+          "Se hai notato un bug o qualcosa da migliorare o correggere, ti preghiamo di segnalarcelo. Grazie.",
+      },
       vppTitle: "Lo vuoi sulla tua barca?",
       vppText:
         "Possiamo far girare il VPP completo sulle tue polari e sulle sezioni della tua carena, con il foil CAFAR dimensionato sul tuo progetto.",

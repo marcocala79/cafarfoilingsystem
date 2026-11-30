@@ -96,6 +96,13 @@ export const Hero = () => {
                 className="w-full h-full rounded-lg"
                 style={{ border: 0, minHeight: "240px" }}
               />
+              <span
+                title={t.sim.beta.notice}
+                className="absolute top-3 left-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-primary/80 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-primary-foreground backdrop-blur-sm"
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
+                {t.sim.beta.label}
+              </span>
               <button
                 type="button"
                 onClick={goFullscreen}

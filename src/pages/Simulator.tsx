@@ -101,6 +101,15 @@ const Simulator = () => {
                 <p className="text-sm text-muted-foreground text-center">{c.hint}</p>
               </div>
 
+              {/* Beta notice: invite users to report bugs */}
+              <div className="flex flex-col items-center gap-2 mt-4 text-center">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-accent">
+                  <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
+                  {c.beta.label}
+                </span>
+                <p className="text-xs text-muted-foreground max-w-xl leading-relaxed">{c.beta.notice}</p>
+              </div>
+
               {/* Cross-CTA to the quote / preorder page */}
               <div className="text-center mt-6">
                 <Button asChild size="lg" variant="outline" className="border-accent/40 text-foreground hover:bg-accent/10">
