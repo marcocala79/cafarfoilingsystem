@@ -1,9 +1,10 @@
+import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { Head } from "vite-react-ssg";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ScrollReveal";
-import { Monitor } from "lucide-react";
+import { Monitor, Maximize } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/i18n/LanguageProvider";
 import oceanBg from "@/assets/hero-ocean-tech.webp";
@@ -11,11 +12,21 @@ import oceanBg from "@/assets/hero-ocean-tech.webp";
 const SITE_URL = "https://cafarfoilingsystem.com";
 
 const Simulator = () => {
-  const { t, lang, homePath } = useI18n();
+  const { t, lang } = useI18n();
   const c = t.sim;
   const canonical = lang === "it" ? `${SITE_URL}/it/simulatore` : `${SITE_URL}/simulator`;
   const simSrc = lang === "it" ? "/sim/index.html?lang=it" : "/sim/index.html?lang=en";
   const quotePath = lang === "it" ? "/it/preventivo" : "/quote";
+
+  const iframeRef = useRef<HTMLIFrameElement>(null);
+  const goFullscreen = () => {
+    const el = iframeRef.current as (HTMLIFrameElement & {
+      webkitRequestFullscreen?: () => void;
+      msRequestFullscreen?: () => void;
+    }) | null;
+    if (!el) return;
+    (el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen)?.call(el);
+  };
 
   return (
     <div className="min-h-screen relative">
@@ -68,6 +79,7 @@ const Simulator = () => {
 
               <div className="bg-card rounded-xl shadow-elegant p-2 sm:p-3">
                 <iframe
+                  ref={iframeRef}
                   src={simSrc}
                   title={c.iframeTitle}
                   allow="fullscreen"
@@ -81,7 +93,13 @@ const Simulator = () => {
                   }}
                 />
               </div>
-              <p className="text-sm text-muted-foreground text-center mt-4">{c.hint}</p>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-4">
+                <Button variant="outline" size="sm" onClick={goFullscreen} className="border-border">
+                  <Maximize className="mr-2 h-4 w-4" />
+                  {c.fullscreen}
+                </Button>
+                <p className="text-sm text-muted-foreground text-center">{c.hint}</p>
+              </div>
 
               {/* Cross-CTA to the quote / preorder page */}
               <div className="text-center mt-6">
@@ -98,9 +116,17 @@ const Simulator = () => {
               <StaggerContainer className="grid md:grid-cols-3 gap-8" staggerDelay={0.1}>
                 {c.cards.map((card, i) => (
                   <StaggerItem key={i}>
-                    <div className="bg-card p-8 rounded-lg shadow-elegant h-full">
+                    <div className="bg-card p-8 rounded-lg shadow-elegant h-full flex flex-col">
                       <h2 className="text-lg font-semibold text-foreground mb-3">{card.title}</h2>
                       <p className="text-muted-foreground leading-relaxed">{card.description}</p>
+                      {i === 2 && (
+                        <Link
+                          to={quotePath}
+                          className="mt-4 inline-flex items-center font-medium text-accent hover:text-accent/80 transition-colors"
+                        >
+                          {c.bringBoatCta}
+                        </Link>
+                      )}
                     </div>
                   </StaggerItem>
                 ))}
@@ -112,7 +138,7 @@ const Simulator = () => {
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">{c.vppTitle}</h2>
                   <p className="text-muted-foreground max-w-2xl mx-auto mb-8">{c.vppText}</p>
                   <Button asChild size="lg">
-                    <Link to={`${homePath}#contact`}>{c.vppCta}</Link>
+                    <Link to={quotePath}>{c.vppCta}</Link>
                   </Button>
                 </div>
               </ScrollReveal>

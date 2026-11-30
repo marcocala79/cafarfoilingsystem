@@ -1,7 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Play, Zap, Users } from "lucide-react";
+import { Play, Zap, Users, Maximize } from "lucide-react";
 import heroImage from "@/assets/hero-ocean-tech.webp";
 import simPreview from "@/assets/sim-preview.jpg";
 import { useI18n } from "@/i18n/LanguageProvider";
@@ -13,6 +13,15 @@ export const Hero = () => {
   // start its 3-minute free trial for visitors who never asked for it and put a
   // heavy 3D iframe in the first paint of the home page.
   const [started, setStarted] = useState(false);
+  const iframeRef = useRef<HTMLIFrameElement>(null);
+  const goFullscreen = () => {
+    const el = iframeRef.current as (HTMLIFrameElement & {
+      webkitRequestFullscreen?: () => void;
+      msRequestFullscreen?: () => void;
+    }) | null;
+    if (!el) return;
+    (el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen)?.call(el);
+  };
   const navigate = useNavigate();
   const simSrc = lang === "it" ? "/sim/index.html?lang=it" : "/sim/index.html?lang=en";
   const simPath = lang === "it" ? "/it/simulatore" : "/simulator";
@@ -78,14 +87,25 @@ export const Hero = () => {
         {/* The simulator, first thing on the page */}
         <div className="mt-5 flex-1 min-h-[260px] flex">
           {started ? (
-            <div className="w-full bg-card rounded-xl shadow-elegant p-1.5 sm:p-2">
+            <div className="relative w-full bg-card rounded-xl shadow-elegant p-1.5 sm:p-2">
               <iframe
+                ref={iframeRef}
                 src={simSrc}
                 title={t.sim.iframeTitle}
                 allow="fullscreen"
                 className="w-full h-full rounded-lg"
                 style={{ border: 0, minHeight: "240px" }}
               />
+              <button
+                type="button"
+                onClick={goFullscreen}
+                aria-label={t.sim.fullscreen}
+                title={t.sim.fullscreen}
+                className="absolute top-3 right-3 z-10 flex items-center gap-1.5 rounded-md bg-primary/80 px-2.5 py-1.5 text-xs font-medium text-primary-foreground backdrop-blur-sm hover:bg-primary transition-colors"
+              >
+                <Maximize className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">{t.sim.fullscreen}</span>
+              </button>
             </div>
           ) : (
             <button

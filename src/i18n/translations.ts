@@ -52,10 +52,11 @@ export interface Dict {
   sim: {
     meta: { title: string; description: string };
     eyebrow: string; heading: string; subtitle: string; iframeTitle: string; hint: string;
-    mobileNotice: string;
+    mobileNotice: string; fullscreen: string;
     cards: { title: string; description: string }[];
     vppTitle: string; vppText: string; vppCta: string;
     quoteCta: string;
+    bringBoatCta: string;
   };
   quote: {
     meta: { title: string; description: string };
@@ -114,7 +115,7 @@ export const translations: Record<Lang, Dict> = {
       ctaCollaborate: "Collaborate With Us",
       imgAlt: "CAFAR canting foil arm hydrofoil system on a racing sailing yacht at sea",
       simStart: "Start the simulator",
-      simHint: "Sail a CAFAR boat in your browser — 3 minutes free, no sign-up.",
+      simHint: "Free, always. 3 minutes of flight with no sign-up; free registration removes the time limit and unlocks all 67 parameters.",
     },
     project: {
       eyebrow: "The Project",
@@ -510,38 +511,40 @@ export const translations: Record<Lang, Dict> = {
       meta: {
         title: "CAFAR Simulator — Foiling Sailing Simulator | Mini 6.50",
         description:
-          "Free online foiling simulator: fly a Mini 6.50 on the patented CAFAR canting foil arm. Real-time physics, wind, trim and foil geometry — 3 minutes free.",
+          "Free online foiling sailing simulator: fly a Mini 6.50 on the patented CAFAR canting foil arm. Free, always — 3 minutes with no sign-up, then free registration removes the time limit and unlocks all 67 parameters.",
       },
       eyebrow: "Real-time physics",
       heading: "CAFAR Simulator",
       subtitle:
-        "Fly a Mini 6.50 on a single canting foil arm. Real-time physics, three minutes free, then you unlock every control.",
+        "Try it. Fly it. Bring your own boat. A Mini 6.50 flying on a single canting foil arm — free, always: 3 minutes right away with no sign-up, then free registration removes the time limit and unlocks all 67 parameters.",
       iframeTitle: "CAFAR Simulator",
       hint: "Best on desktop. The simulator runs entirely in your browser — nothing to install.",
       cards: [
         {
-          title: "In the free demo",
+          title: "1 · Try it",
           description:
-            "Play with the breeze: true wind speed and direction, apparent angle, trim response and the camera views. Watch the hull lift as the canting foil arm takes the load.",
+            "3 minutes right away, no sign-up. Wind controls only — true wind speed and direction, apparent angle and trim. Watch the hull lift as the canting foil arm takes the load.",
         },
         {
-          title: "What your email unlocks",
+          title: "2 · Fly it",
           description:
-            "The full cockpit: sail plan, weights and ballast, appendages, CAFAR foil geometry, autopilots, polars and the foil optimiser.",
+            "Free registration: no time limit and all 67 parameters — sail plan, weights and ballast, appendages, CAFAR foil geometry, autopilots, polars and the foil optimiser.",
         },
         {
-          title: "The complete VPP",
+          title: "3 · Bring your own boat",
           description:
-            "This demo runs on a Mini 6.50 model. The full VPP can be set up on any hull — we run it as part of our design work.",
+            "Want another boat's parameters? Having your own hull set up in the simulator is something you request from the team.",
         },
       ],
       mobileNotice:
         "This is not a game but a realistic simulator: for the best experience we recommend using it from a desktop browser.",
+      fullscreen: "Full screen",
       vppTitle: "Want it on your own boat?",
       vppText:
         "We can run the complete VPP on your polars and your hull sections, with the CAFAR foil sized for your project.",
       vppCta: "Talk to us",
-      quoteCta: "Want CAFAR on your boat? Quote & preorder →",
+      quoteCta: "Want your own boat in the simulator? Talk to us →",
+      bringBoatCta: "Request your boat →",
     },
     quote: {
       meta: {
@@ -655,7 +658,7 @@ export const translations: Record<Lang, Dict> = {
       ctaCollaborate: "Collabora con Noi",
       imgAlt: "Sistema a foil basculante CAFAR su uno yacht a vela da regata in navigazione",
       simStart: "Avvia il simulatore",
-      simHint: "Naviga una barca CAFAR dal browser — 3 minuti gratis, senza registrarti.",
+      simHint: "Gratis, sempre. 3 minuti di volo senza registrazione; con la registrazione gratuita nessun limite di tempo e tutti i 67 parametri.",
     },
     project: {
       eyebrow: "Il Progetto",
@@ -1051,38 +1054,40 @@ export const translations: Record<Lang, Dict> = {
       meta: {
         title: "Simulatore CAFAR — Simulatore di vela foiling | Mini 6.50",
         description:
-          "Simulatore di vela foiling online e gratuito: porta in volo un Mini 6.50 con il braccio di foil CAFAR brevettato. Fisica in tempo reale, vento, trim e geometria del foil — 3 minuti gratis.",
+          "Simulatore di vela foiling online e gratuito: porta in volo un Mini 6.50 con il braccio di foil CAFAR brevettato. Gratis, sempre — 3 minuti senza registrazione, poi la registrazione gratuita toglie il limite di tempo e sblocca tutti i 67 parametri.",
       },
       eyebrow: "Fisica in tempo reale",
       heading: "Simulatore CAFAR",
       subtitle:
-        "Porta un Mini 6.50 in volo con un solo braccio di foil. Fisica in tempo reale, 3 minuti gratis, poi sblocchi tutti i controlli.",
+        "Prova. Vola. Porta la tua barca. Un Mini 6.50 in volo su un solo braccio di foil — gratis, sempre: 3 minuti subito senza registrazione, poi la registrazione gratuita toglie il limite di tempo e sblocca tutti i 67 parametri.",
       iframeTitle: "Simulatore CAFAR",
       hint: "Meglio da desktop. Il simulatore gira interamente nel browser — niente da installare.",
       cards: [
         {
-          title: "Nella demo gratuita",
+          title: "1 · Prova",
           description:
-            "Gioca col vento: intensità e direzione del vento reale, angolo apparente, risposta al trim e le viste della camera. Guarda lo scafo salire mentre il braccio di foil prende il carico.",
+            "3 minuti subito, senza registrazione. Solo i controlli del vento — intensità e direzione del vento reale, angolo apparente e trim. Guarda lo scafo salire mentre il braccio di foil prende il carico.",
         },
         {
-          title: "Cosa sblocchi con l'email",
+          title: "2 · Vola",
           description:
-            "Tutto il pozzetto: piano velico, pesi e zavorra, appendici, geometria del foil CAFAR, autopiloti, polari e ottimizzatore del foil.",
+            "Registrazione gratuita: nessun limite di tempo e tutti i 67 parametri — piano velico, pesi e zavorra, appendici, geometria del foil CAFAR, autopiloti, polari e ottimizzatore del foil.",
         },
         {
-          title: "Il VPP completo",
+          title: "3 · Porta la tua barca",
           description:
-            "Questa demo gira su un modello di Mini 6.50. Il VPP completo può essere tarato su qualsiasi carena: lo usiamo come parte del nostro lavoro di progettazione.",
+            "Vuoi i parametri di un'altra barca? Avere la tua carena nel simulatore si richiede al team.",
         },
       ],
       mobileNotice:
         "Questo non è un gioco ma un simulatore realistico: per un utilizzo ottimale ti consigliamo di usarlo dal browser di un computer.",
+      fullscreen: "Schermo intero",
       vppTitle: "Lo vuoi sulla tua barca?",
       vppText:
         "Possiamo far girare il VPP completo sulle tue polari e sulle sezioni della tua carena, con il foil CAFAR dimensionato sul tuo progetto.",
       vppCta: "Scrivici",
-      quoteCta: "Vuoi CAFAR sulla tua barca? Preventivo e preordine →",
+      quoteCta: "Vuoi impostare i parametri della tua barca? Contattaci →",
+      bringBoatCta: "Richiedi la tua barca →",
     },
     quote: {
       meta: {
