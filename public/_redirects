@@ -1,6 +1,13 @@
 # Serve the prerendered Italian page for /it (static HTML wins over SPA fallback)
 /it        /it.html      200
 
+# --- Launch short links (branded, keep the UTM tracking on the target) -------
+# Short, shareable URLs for comments, bios and outreach. Each 301s to the
+# simulator with its campaign UTMs, so clicks still land in Analytics by source.
+/vola      /simulator?utm_source=linkedin&utm_medium=social&utm_campaign=sim-launch&utm_content=marco        302
+/vola-f    /simulator?utm_source=linkedin&utm_medium=social&utm_campaign=sim-launch&utm_content=francesco    302
+/vola-ig   /simulator?utm_source=instagram&utm_medium=social&utm_campaign=sim-launch                         302
+
 # SPA fallback: any other path is handled by client-side routing.
 # Real static files (/, /sitemap.xml, /robots.txt, /og-image.jpg, assets) are
 # served directly and never hit this rule.
