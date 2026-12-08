@@ -486,11 +486,12 @@ function setupUI(){$("sub").textContent=`${D.name} · LOA ${L.toFixed(2)} m · b
   else if(k==="q")env.twa=clamp(env.twa-2,30,175);else if(k==="e")env.twa=clamp(env.twa+2,30,175);
   else if(k==="z")c.arm_cant=clamp(c.arm_cant+2,-30,70);else if(k==="x")c.arm_cant=clamp(c.arm_cant-2,-30,70);
   else if(k==="f")c.flap_angle=clamp(c.flap_angle+1,-15,15);else if(k==="v")c.flap_angle=clamp(c.flap_angle-1,-15,15);
-  else if(k===" ")$("bp").click();else if(k==="r")reset();else if(k==="c")toggleCine();else if(CINE.on&&k>="1"&&k<="3")cineShot(+k);else u=false;if(u)e.preventDefault()})}
+  else if(k===" ")$("bp").click();else if(k==="r")reset();else if(k==="t")takeoff();else if(k==="c")toggleCine();else if(CINE.on&&k>="1"&&k<="3")cineShot(+k);else u=false;if(u)e.preventDefault()})}
 function syncUI(){$("arm_x").max=(RG.mx-0.15).toFixed(2);if(c.arm_x>RG.mx-0.15)c.arm_x=+(RG.mx-0.15).toFixed(2);const vals={tws:env.tws,twa:env.twa,pow:env.pow*100};for(const k of KEYS)vals[k]=c[k];
  for(const k in vals){const e=$(k);if(e&&document.activeElement!==e){e.value=vals[k];const o=$("o_"+k);if(o)o.textContent=(FMT[k]||R2)(vals[k])}}
  const Am=polyArea(RG.main),Aj=polyArea(RG.jib);$("areas").textContent=`Main ${Am.toFixed(1)} m² · solent ${Aj.toFixed(1)} m² · upwind ${(Am+Aj).toFixed(1)} m² · air draft ${(RG.mastTop-wl).toFixed(2)} m`+(RG.mastTop-wl>12.001?" (above the 12 m class limit)":"")}
 function reset(){env.capsize=null;env.paused=false;$("bp").textContent="Pause";Object.assign(st,{u:3*KN,v:0,h:0,hd:0,th:0,thd:0,ph:0,phd:0,t:0,dist:0,drift:0});c.cant=20;c.crew_y=0.9;c.arm_cant=C0.arm_cant;c.tilt=C0.tilt;c.flap_angle=0;iF=iH=iT=0;env.pow=env.powUser;hist.length=0}
+function takeoff(){env.capsize=null;env.paused=false;$("bp").textContent="Pause";env.tws=18;env.twa=115;env.pow=env.powUser=1;if(!c.cafar){c.cafar=true;const cb=$("cafar");if(cb)cb.checked=true}c.cant=22;c.crew_y=1.0;c.arm_cant=C0.arm_cant;c.flap_angle=0;c.helm=0;st.u=Math.max(st.u,10*KN);RG=rig();rebuild();syncUI();cineHint("DECOLLO · 18 kn · TWA 115° · CAFAR on")}
 // ---------------------------------------------------------------- WebGL
 const cv=$("gl"),gl=cv.getContext("webgl",{antialias:true,alpha:false});
 function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(x);return x}
@@ -642,7 +643,7 @@ function toggleCine(){CINE.on=!CINE.on;
  if(CINE.on){window.__CINEMA=true;document.body.classList.add("cinema");document.body.classList.remove("trial");
   const ch=document.getElementById("chip");if(ch)ch.style.display="none";const gt=document.getElementById("gate");if(gt)gt.classList.remove("on");
   CINE.savedArrows=env.arrows;env.arrows=false;env.paused=false;const bp=$("bp");if(bp)bp.textContent="Pause";
-  CINE.shot=0;CINE.t0=performance.now();cineHint("CINEMA · 1 Chase · 2 Water · 3 Orbit · C exit");}
+  CINE.shot=0;CINE.t0=performance.now();cineHint("CINEMA · T decollo · 1 Chase · 2 Water · 3 Orbit · C exit");}
  else{document.body.classList.remove("cinema");env.arrows=CINE.savedArrows;cam.cineTgt=null;}}
 function cineShot(n){if(n<1||n>3)return;CINE.shot=n-1;CINE.t0=performance.now();cineHint(CINE.names[CINE.shot]);}
 function cineStep(now){const t=(now-CINE.t0)/1000,H=Math.max(L,RG.mastTop);
