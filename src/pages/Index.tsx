@@ -11,6 +11,7 @@ import { VppResults } from "@/components/VppResults";
 import { Applicazioni } from "@/components/Applicazioni";
 import { PatentClaims } from "@/components/PatentClaims";
 import { Inventori } from "@/components/Inventori";
+import { Endorsements } from "@/components/Endorsements";
 import { Partnership } from "@/components/Partnership";
 import { Contatti } from "@/components/Contatti";
 import { Footer } from "@/components/Footer";
@@ -55,6 +56,7 @@ const Index = () => {
         <Applicazioni />
         <PatentClaims />
         <Inventori />
+        <Endorsements />
         <Partnership />
         <Contatti />
         <Footer />

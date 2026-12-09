@@ -39,6 +39,7 @@ export interface Dict {
     reasons: { title: string; description: string }[];
     quote: string; quoteAuthor: string; cta: string;
   };
+  endorsements: { heading: string; linkLabel: string };
   contact: {
     eyebrow: string; heading: string; intro: string; infoTitle: string; infoText: string; patentLabel: string;
     form: {
@@ -77,7 +78,7 @@ export interface Dict {
       successTitle: string; successMsg: string; errTitle: string; errMsg: string;
     };
   };
-  footer: { tagline: string; navHeading: string; project: string; how: string; apps: string; simulator: string; quote: string; rights: string };
+  footer: { tagline: string; navHeading: string; followHeading: string; followLabel: string; project: string; how: string; apps: string; simulator: string; quote: string; rights: string };
 }
 
 export const translations: Record<Lang, Dict> = {
@@ -480,6 +481,10 @@ export const translations: Record<Lang, Dict> = {
       quoteAuthor: "— Charles Darwin",
       cta: "Get in Touch",
     },
+    endorsements: {
+      heading: "Partners & Endorsements",
+      linkLabel: "Visit the website of",
+    },
     contact: {
       eyebrow: "Contact",
       heading: "Let's talk about the future",
@@ -621,6 +626,8 @@ export const translations: Record<Lang, Dict> = {
       tagline:
         "Canting Foil Arm — patented marine technology for higher foiling performance, righting moment and stability in sailing and racing.",
       navHeading: "Navigation",
+      followHeading: "Follow us",
+      followLabel: "CAFAR on",
       project: "The Project",
       how: "How It Works",
       apps: "Applications",
@@ -1004,7 +1011,7 @@ export const translations: Record<Lang, Dict> = {
     },
     partner: {
       eyebrow: "Partnership",
-      heading: "Costruiamo Insieme il Futuro del Foiling.",
+      heading: "Costruiamo insieme il futuro del foiling.",
       intro:
         "Cerchiamo partner ambiziosi — cantieri nautici, velisti, team da regata, investitori e innovatori — pronti a far progredire la vela e la progettazione navale.",
       reasons: [
@@ -1027,6 +1034,10 @@ export const translations: Record<Lang, Dict> = {
         "Nella lunga storia dell'umanità hanno prevalso coloro che hanno imparato a collaborare e a improvvisare in modo più efficace.",
       quoteAuthor: "— Charles Darwin",
       cta: "Mettiti in Contatto",
+    },
+    endorsements: {
+      heading: "Partner & Endorsement",
+      linkLabel: "Visita il sito di",
     },
     contact: {
       eyebrow: "Contatti",
@@ -1169,6 +1180,8 @@ export const translations: Record<Lang, Dict> = {
       tagline:
         "Canting Foil Arm — tecnologia nautica brevettata per prestazioni in foiling, momento raddrizzante e stabilità superiori nella vela e nelle regate.",
       navHeading: "Navigazione",
+      followHeading: "Seguici",
+      followLabel: "CAFAR su",
       project: "Il Progetto",
       how: "Come Funziona",
       apps: "Applicazioni",

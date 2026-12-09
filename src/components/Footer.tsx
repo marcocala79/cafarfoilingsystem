@@ -1,6 +1,13 @@
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Instagram, Linkedin } from "lucide-react";
 import { useI18n } from "@/i18n/LanguageProvider";
 import { openCookiePreferences } from "@/lib/consent";
+
+// The LinkedIn page has no custom URL yet: the numeric one is permanent and keeps working after a rename.
+const socials = [
+  { name: "LinkedIn", icon: Linkedin, url: "https://www.linkedin.com/company/145586956" },
+  { name: "Instagram", icon: Instagram, url: "https://www.instagram.com/cafar.foiling/" },
+];
 
 export const Footer = () => {
   const { t, lang, homePath } = useI18n();
@@ -66,6 +73,25 @@ export const Footer = () => {
             </ul>
           </div>
 
+          <div>
+            <h4 className="text-lg font-semibold mb-4">{t.footer.followHeading}</h4>
+            <ul className="flex gap-3">
+              {socials.map((social) => (
+                <li key={social.name}>
+                  <a
+                    href={social.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${t.footer.followLabel} ${social.name}`}
+                    title={social.name}
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-background/30 text-background/80 transition-colors hover:border-accent hover:bg-accent hover:text-accent-foreground"
+                  >
+                    <social.icon className="h-5 w-5" aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
         <div className="border-t border-background/20 pt-8 flex flex-col sm:flex-row items-center justify-center gap-x-4 gap-y-2 text-center text-background/50">

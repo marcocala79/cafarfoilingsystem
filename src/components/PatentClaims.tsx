@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { ScrollReveal, StaggerContainer, StaggerItem } from "@/components/ScrollReveal";
 import { Badge } from "@/components/ui/badge";
@@ -24,6 +25,7 @@ import {
   Rocket,
   Brain,
   Settings,
+  ChevronDown,
 } from "lucide-react";
 import { useI18n } from "@/i18n/LanguageProvider";
 
@@ -65,6 +67,8 @@ const StarRating = ({ count }: { count: number }) => (
 
 export const PatentClaims = () => {
   const { t } = useI18n();
+  // The claim rows stay folded under the heading until the visitor opens them.
+  const [open, setOpen] = useState(false);
   const claims = t.patent.claims.map((c, i) => ({ ...c, ...claimMeta[i], id: `claim-${i + 1}` }));
   const packages = t.patent.packages.map((p, i) => ({ ...p, ...packageMeta[i] }));
 
@@ -75,7 +79,21 @@ export const PatentClaims = () => {
           <div className="text-center mb-16">
             <p className="text-accent font-medium mb-2">{t.patent.eyebrow}</p>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              {t.patent.heading}
+              <button
+                type="button"
+                onClick={() => setOpen((o) => !o)}
+                aria-expanded={open}
+                aria-controls="patent-claims-list"
+                className="group inline-flex items-center justify-center gap-3 md:gap-4 text-center rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-4 focus-visible:ring-offset-background"
+              >
+                <span>{t.patent.heading}</span>
+                <span className="flex h-10 w-10 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full border border-accent/50 text-accent transition-colors duration-300 group-hover:bg-accent group-hover:text-accent-foreground">
+                  <ChevronDown
+                    aria-hidden="true"
+                    className={`h-6 w-6 md:h-7 md:w-7 transition-transform duration-300 ${open ? "rotate-180" : ""}`}
+                  />
+                </span>
+              </button>
             </h2>
             <p className="text-xl text-foreground/80 max-w-3xl mx-auto">
               {t.patent.intro}
@@ -86,8 +104,16 @@ export const PatentClaims = () => {
           </div>
         </ScrollReveal>
 
-        {/* Claims Accordion */}
-        <Accordion type="multiple" className="space-y-3 mb-16">
+        {/* Claims Accordion — folded by default, opened from the arrow next to the heading.
+            Kept in the DOM when closed (for the prerendered HTML); `invisible` takes it out of tab order. */}
+        <div
+          id="patent-claims-list"
+          className={`grid transition-[grid-template-rows,visibility] duration-500 ease-in-out ${
+            open ? "grid-rows-[1fr] visible" : "grid-rows-[0fr] invisible"
+          }`}
+        >
+          <div className="overflow-hidden">
+        <Accordion type="multiple" className="space-y-3 pb-16 px-1 -mx-1 pt-1">
           {claims.map((claim) => (
             <AccordionItem
               key={claim.id}
@@ -160,6 +186,8 @@ export const PatentClaims = () => {
             </AccordionItem>
           ))}
         </Accordion>
+          </div>
+        </div>
 
         <ScrollReveal>
           <div className="text-center mb-10">
