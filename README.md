@@ -1,73 +1,51 @@
-# Welcome to your Lovable project
+# CAFAR Foiling System
 
-## Project info
+Sito di CAFAR Foiling System, in italiano e in inglese: presentazione del
+sistema, simulatore, richiesta di preventivo e una pagina di amministrazione.
+Online su https://www.cafarfoilingsystem.com
 
-**URL**: https://lovable.dev/projects/2630f6c4-1377-4109-92a7-c78d3a5f95ac
+## Com'è fatto
 
-## How can I edit this code?
+React con TypeScript, costruito con Vite. L'interfaccia usa Tailwind CSS e i
+componenti shadcn/ui, basati su Radix. I contenuti gestibili e i dati dei
+moduli stanno su Supabase.
 
-There are several ways of editing your application.
+## Lavorare in locale
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/2630f6c4-1377-4109-92a7-c78d3a5f95ac) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Il server di sviluppo risponde all'indirizzo che Vite stampa all'avvio.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Compilare
 
-**Use GitHub Codespaces**
+```bash
+npm run build
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Il comando esegue `vite-react-ssg build`, che non si limita a impacchettare
+l'applicazione: **prerendera ogni pagina in HTML statico** dentro `dist`, una
+per percorso (`/`, `/it`, `/simulator`, `/quote`, `/admin`). Serve perché i
+motori di ricerca e le anteprime dei social ricevano la pagina già scritta,
+invece di un contenitore vuoto da riempire con JavaScript.
 
-## What technologies are used for this project?
+Due varianti, per i casi particolari:
 
-This project is built with:
+- `npm run build:spa` compila senza prerenderizzare, utile solo per prove
+- `npm run build:dev` prerendera in modalità sviluppo
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Il controllo del codice si lancia con `npm run lint`.
 
-## How can I deploy this project?
+## Pubblicazione
 
-Simply open [Lovable](https://lovable.dev/projects/2630f6c4-1377-4109-92a7-c78d3a5f95ac) and click on Share -> Publish.
+Il sito sta su **Netlify**. La configurazione è in `netlify.toml`: comando
+`npm run build`, cartella pubblicata `dist`, Node 20. Le riscritture degli
+indirizzi stanno in `public/_redirects`, le intestazioni HTTP in
+`public/_headers`.
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Il collegamento fra il repository e Netlify si configura nel pannello Netlify
+e non lascia traccia nei file del progetto: per sapere se una pubblicazione
+parte da sola a ogni deposito su `main`, si guarda lì, in Site configuration,
+Build & deploy, Continuous deployment.
