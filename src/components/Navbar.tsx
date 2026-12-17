@@ -65,7 +65,7 @@ export const Navbar = () => {
       }`}
     >
       <div className="max-w-6xl mx-auto px-6">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between gap-6 h-16">
           {/* Logo */}
           <button
             onClick={() => scrollToSection("hero")}
@@ -82,7 +82,7 @@ export const Navbar = () => {
           </button>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden xl:flex items-center space-x-6 whitespace-nowrap">
             {navItems.map((item) => (
               <button
                 key={item.id}
@@ -107,7 +107,7 @@ export const Navbar = () => {
           </div>
 
           {/* CTA Button & Theme Toggle */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3">
             <LangSwitch />
             <ThemeToggle />
             <Button
@@ -121,7 +121,7 @@ export const Navbar = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="md:hidden flex items-center gap-3">
+          <div className="xl:hidden flex items-center gap-3">
             <LangSwitch />
             <ThemeToggle />
             <button
@@ -139,7 +139,7 @@ export const Navbar = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden bg-primary/95 backdrop-blur-md py-4 border-t border-primary-foreground/10">
+          <div className="xl:hidden bg-primary/95 backdrop-blur-md py-4 border-t border-primary-foreground/10">
             {navItems.map((item) => (
               <button
                 key={item.id}
