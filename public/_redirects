@@ -7,6 +7,9 @@
 /vola      /simulator?utm_source=linkedin&utm_medium=social&utm_campaign=sim-launch&utm_content=marco        302
 /vola-f    /simulator?utm_source=linkedin&utm_medium=social&utm_campaign=sim-launch&utm_content=francesco    302
 /vola-ig   /simulator?utm_source=instagram&utm_medium=social&utm_campaign=sim-launch                         302
+# Press release e-mails: English and Italian
+/vola-press   /simulator?utm_source=press&utm_medium=email&utm_campaign=press-release&utm_content=en      302
+/vola-stampa  /it/simulatore?utm_source=press&utm_medium=email&utm_campaign=press-release&utm_content=it  302
 
 # SPA fallback: any other path is handled by client-side routing.
 # Real static files (/, /sitemap.xml, /robots.txt, /og-image.jpg, assets) are
