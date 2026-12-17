@@ -11,6 +11,7 @@ import Index from "./pages/Index";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Simulator from "./pages/Simulator";
 import Quote from "./pages/Quote";
+import Press from "./pages/Press";
 import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 
@@ -44,6 +45,8 @@ export const routes: RouteRecord[] = [
       { path: "it/simulatore", element: <Simulator /> },
       { path: "quote", element: <Quote /> },
       { path: "it/preventivo", element: <Quote /> },
+      { path: "press", element: <Press /> },
+      { path: "it/stampa", element: <Press /> },
       // Private: access is enforced by the database, not by the route.
       { path: "admin", element: <Admin /> },
       // ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE

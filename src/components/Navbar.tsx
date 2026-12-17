@@ -15,6 +15,7 @@ export const Navbar = () => {
   // The sections live on the home page: from any other route we navigate there with a hash.
   const isHome = pathname === "/" || pathname === "/it" || pathname === "/it/";
   const simulatorPath = lang === "it" ? "/it/simulatore" : "/simulator";
+  const pressPath = lang === "it" ? "/it/stampa" : "/press";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -97,6 +98,12 @@ export const Navbar = () => {
             >
               {t.nav.simulator}
             </Link>
+            <Link
+              to={pressPath}
+              className="text-primary-foreground/80 hover:text-primary-foreground transition-colors text-sm font-medium"
+            >
+              {t.nav.press}
+            </Link>
           </div>
 
           {/* CTA Button & Theme Toggle */}
@@ -148,6 +155,13 @@ export const Navbar = () => {
               className="block w-full text-left px-4 py-3 text-primary-foreground/80 hover:text-primary-foreground hover:bg-primary-foreground/10 transition-colors"
             >
               {t.nav.simulator}
+            </Link>
+            <Link
+              to={pressPath}
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="block w-full text-left px-4 py-3 text-primary-foreground/80 hover:text-primary-foreground hover:bg-primary-foreground/10 transition-colors"
+            >
+              {t.nav.press}
             </Link>
             <div className="px-4 pt-4">
               <Button

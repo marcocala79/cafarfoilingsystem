@@ -25,7 +25,7 @@ export default defineConfig(({ mode }) => ({
     formatting: "minify",
     includedRoutes: () => [
       "/", "/it", "/privacy", "/it/privacy", "/simulator", "/it/simulatore",
-      "/quote", "/it/preventivo",
+      "/quote", "/it/preventivo", "/press", "/it/stampa",
       // Prerendered only so /admin is served as its own page instead of
       // falling back to the home page HTML. Its content is the login form.
       "/admin",

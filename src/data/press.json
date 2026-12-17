@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-17",
+  "releases": [
+    {
+      "date": "2026-12-17",
+      "title": {
+        "it": "Un solo foil per entrambe le mura: CAFAR apre a tutti il suo simulatore",
+        "en": "One foil for both tacks: CAFAR opens its simulator to everyone"
+      },
+      "files": {
+        "it": {
+          "docx": "/press/CAFAR_comunicato-stampa_IT_2026-12-17.docx",
+          "pdf": "/press/CAFAR_comunicato-stampa_IT_2026-12-17.pdf"
+        },
+        "en": {
+          "docx": "/press/CAFAR_press-release_EN_2026-12-17.docx",
+          "pdf": "/press/CAFAR_press-release_EN_2026-12-17.pdf"
+        }
+      }
+    }
+  ],
+  "coverage": []
+}

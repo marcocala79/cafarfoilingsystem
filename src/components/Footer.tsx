@@ -16,6 +16,7 @@ export const Footer = () => {
   const privacyPath = lang === "it" ? "/it/privacy" : "/privacy";
   const simulatorPath = lang === "it" ? "/it/simulatore" : "/simulator";
   const quotePath = lang === "it" ? "/it/preventivo" : "/quote";
+  const pressPath = lang === "it" ? "/it/stampa" : "/press";
   const isHome = pathname === "/" || pathname === "/it" || pathname === "/it/";
 
   // The sections live on the home page: from any other route we navigate there with a hash.
@@ -68,6 +69,11 @@ export const Footer = () => {
               <li>
                 <Link to={quotePath} className="hover:text-background transition-colors">
                   {t.footer.quote}
+                </Link>
+              </li>
+              <li>
+                <Link to={pressPath} className="hover:text-background transition-colors">
+                  {t.footer.press}
                 </Link>
               </li>
             </ul>

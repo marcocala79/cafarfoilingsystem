@@ -2,7 +2,7 @@ export type Lang = "en" | "it";
 
 export interface Dict {
   meta: { title: string; description: string };
-  nav: { project: string; howItWorks: string; applications: string; patent: string; partner: string; simulator: string; contact: string };
+  nav: { project: string; howItWorks: string; applications: string; patent: string; partner: string; simulator: string; press: string; contact: string };
   side: { home: string; project: string; howItWorks: string; physics: string; vpp: string; applications: string; patent: string; inventors: string; partner: string; contact: string };
   hero: { patent: string; tagline: string; ctaDiscover: string; ctaCollaborate: string; imgAlt: string; simStart: string; simHint: string };
   project: {
@@ -78,7 +78,7 @@ export interface Dict {
       successTitle: string; successMsg: string; errTitle: string; errMsg: string;
     };
   };
-  footer: { tagline: string; navHeading: string; followHeading: string; followLabel: string; project: string; how: string; apps: string; simulator: string; quote: string; rights: string };
+  footer: { tagline: string; navHeading: string; followHeading: string; followLabel: string; project: string; how: string; apps: string; simulator: string; quote: string; press: string; rights: string };
 }
 
 export const translations: Record<Lang, Dict> = {
@@ -95,6 +95,7 @@ export const translations: Record<Lang, Dict> = {
       patent: "Patent",
       partner: "Partner",
       simulator: "Simulator",
+      press: "Press",
       contact: "Contact Us",
     },
     side: {
@@ -633,6 +634,7 @@ export const translations: Record<Lang, Dict> = {
       apps: "Applications",
       simulator: "Simulator",
       quote: "Quote & preorder",
+      press: "Press",
       rights: "© 2026 CAFAR Technology. All rights reserved.",
     },
   },
@@ -649,6 +651,7 @@ export const translations: Record<Lang, Dict> = {
       patent: "Brevetto",
       partner: "Partner",
       simulator: "Simulatore",
+      press: "Stampa",
       contact: "Contattaci",
     },
     side: {
@@ -1187,6 +1190,7 @@ export const translations: Record<Lang, Dict> = {
       apps: "Applicazioni",
       simulator: "Simulatore",
       quote: "Preventivo e preordine",
+      press: "Rassegna stampa",
       rights: "© 2026 CAFAR Technology. Tutti i diritti riservati.",
     },
   },
