@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "releases": [
     {
       "date": "2026-12-17",
@@ -19,5 +19,40 @@
       }
     }
   ],
-  "coverage": []
+  "coverage": [
+    {
+      "date": "2026-12-17",
+      "outlet": "EuroSail News",
+      "country": "GB",
+      "language": "en",
+      "type": {
+        "it": "Newsletter di vela",
+        "en": "Sailing newsletter"
+      },
+      "title": "EuroSail News #5941 – Industry News",
+      "summary": {
+        "it": "La newsletter europea di vela, curata con Seahorse, segnala CAFAR e il simulatore gratuito nella sezione Industry News, riprendendo il comunicato.",
+        "en": "The European sailing newsletter, brought out with Seahorse, features CAFAR and its free simulator in the Industry News section, based on the press release."
+      },
+      "quote": "Why carry two foils when only one is working? That question gave rise to CAFAR (Canting Foil Arm System)",
+      "url": "https://www.eurosailnews.com/past-issues/4046-eurosail-news-5941-17-december"
+    },
+    {
+      "date": "2026-12-17",
+      "outlet": "Sea, Sail & Surf",
+      "country": "FR",
+      "language": "en",
+      "type": {
+        "it": "Sito di notizie di vela",
+        "en": "Sailing news site"
+      },
+      "title": "One foil for both tacks: CAFAR opens its simulator to everyone",
+      "summary": {
+        "it": "Il sito francese pubblica il comunicato nella sezione Yacht design dell'edizione inglese: il sistema a foil singolo e l'apertura a tutti del simulatore.",
+        "en": "The French site runs the press release in the Yacht design section of its English edition: the single-foil system and the simulator now open to everyone."
+      },
+      "quote": "A canting arm with a double articulation brings the same foil to the leeward side at every change of tack",
+      "url": "https://www.seasailsurf.com/One-foil-for-both-tacks-CAFAR"
+    }
+  ]
 }
