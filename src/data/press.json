@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "releases": [
     {
       "date": "2026-12-17",
@@ -53,6 +53,23 @@
       },
       "quote": "A canting arm with a double articulation brings the same foil to the leeward side at every change of tack",
       "url": "https://www.seasailsurf.com/One-foil-for-both-tacks-CAFAR"
+    },
+    {
+      "date": "2026-12-20",
+      "outlet": "Saily",
+      "country": "IT",
+      "language": "it",
+      "type": {
+        "it": "Portale di vela",
+        "en": "Sailing portal"
+      },
+      "title": "Un solo foil per entrambe le mura: l’idea di CAFAR (Canting Foil Arm System) che apre a tutti il suo simulatore",
+      "summary": {
+        "it": "Il portale italiano della vela dedica un articolo a CAFAR, basato sul comunicato: come funziona il foil singolo, cosa c’è dentro il simulatore e i commenti di Francesco Belvisi, Ruggero Tita e Rodrigo Azcueta.",
+        "en": "The Italian sailing portal runs a full article on CAFAR, based on the press release: how the single foil works, what is inside the simulator, and comments from Francesco Belvisi, Ruggero Tita and Rodrigo Azcueta."
+      },
+      "quote": "Un braccio basculante a doppia articolazione porta lo stesso foil sul lato sottovento a ogni cambio di mura",
+      "url": "https://www.saily.it/2026/12/20/un-solo-foil-per-entrambe-le-mura-lidea-di-cafar-canting-foil-arm-system-che-apre-a-tutti-il-suo-simulatore-link/"
     }
   ]
 }
