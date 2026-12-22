@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "releases": [
     {
       "date": "2026-12-17",
@@ -70,6 +70,23 @@
       },
       "quote": "Un braccio basculante a doppia articolazione porta lo stesso foil sul lato sottovento a ogni cambio di mura",
       "url": "https://www.saily.it/2026/12/20/un-solo-foil-per-entrambe-le-mura-lidea-di-cafar-canting-foil-arm-system-che-apre-a-tutti-il-suo-simulatore-link/"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "Watersport-TV",
+      "country": "NL",
+      "language": "nl",
+      "type": {
+        "it": "Canale e portale di nautica",
+        "en": "Watersports channel and news site"
+      },
+      "title": "Eén foil voor beide boegen",
+      "summary": {
+        "it": "Il canale olandese di nautica riprende il comunicato: come funziona il foil singolo di CAFAR, cosa c’è dentro il simulatore e il commento di Francesco Belvisi.",
+        "en": "The Dutch watersports channel runs the press release: how CAFAR’s single foil works, what is inside the simulator, and a comment from Francesco Belvisi."
+      },
+      "quote": "Een kantelbare arm met een dubbele scharnierverbinding brengt bij elke koerswisseling dezelfde foil naar de lijzijde",
+      "url": "https://watersport-tv.nl/nieuws/een-foil-voor-beide-boegen/"
     }
   ]
 }
