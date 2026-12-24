@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "releases": [
     {
       "date": "2026-12-17",
@@ -87,6 +87,22 @@
       },
       "quote": "Een kantelbare arm met een dubbele scharnierverbinding brengt bij elke koerswisseling dezelfde foil naar de lijzijde",
       "url": "https://watersport-tv.nl/nieuws/een-foil-voor-beide-boegen/"
+    },
+    {
+      "date": "2026-12-09",
+      "outlet": "Cape Horn Engineering",
+      "country": "GB",
+      "language": "en",
+      "type": {
+        "it": "Post Instagram",
+        "en": "Instagram post"
+      },
+      "title": "Can a Mini sail like a trimaran?",
+      "summary": {
+        "it": "La società di fluidodinamica navale condivide un video del simulatore CAFAR con il Mini 6.50 in volo.",
+        "en": "The marine CFD consultancy shares a video of the CAFAR simulator, with the Mini 6.50 foiling."
+      },
+      "url": "https://www.instagram.com/reel/Dgu7abYoouC/"
     }
   ]
 }
