@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "releases": [
     {
       "date": "2026-12-17",
@@ -103,6 +103,90 @@
         "en": "The marine CFD consultancy shares a video of the CAFAR simulator, with the Mini 6.50 foiling."
       },
       "url": "https://www.instagram.com/reel/Dgu7abYoouC/"
+    },
+    {
+      "date": "2026-12-21",
+      "outlet": "YatVitrini",
+      "country": "TR",
+      "language": "tr",
+      "type": {
+        "it": "Portale di nautica",
+        "en": "Boating portal"
+      },
+      "title": "CAFAR, Tek Foilli Yelken Sistemi İçin Ücretsiz Çevrimiçi Simülatör Sundu",
+      "summary": {
+        "it": "Il portale turco di nautica riprende il comunicato: il foil singolo che passa da un lato all’altro della barca e il simulatore gratuito con il Mini 6.50 virtuale.",
+        "en": "The Turkish boating portal runs the press release: the single foil that moves from one side of the boat to the other, and the free simulator with a virtual Mini 6.50."
+      },
+      "quote": "Yalnızca biri kaldırma kuvveti üretirken neden iki foil taşınsın?",
+      "url": "https://www.yatvitrini.com/haberler/cafar-introduces-free-online-simulator-for-its-single-foil-sailing-system"
+    },
+    {
+      "date": "2026-12-21",
+      "outlet": "Saily",
+      "country": "IT",
+      "language": "it",
+      "type": {
+        "it": "Post Facebook",
+        "en": "Facebook post"
+      },
+      "title": "UN SOLO FOIL PER ENTRAMBE LE MURA - L’idea di CAFAR (Canting Foil Arm System) che apre a tutti il suo simulatore",
+      "summary": {
+        "it": "Saily rilancia sulla propria pagina Facebook l’articolo dedicato a CAFAR e al simulatore.",
+        "en": "Saily shares its article on CAFAR and the simulator on its Facebook page."
+      },
+      "url": "https://www.facebook.com/saily.ilportaledellavela/posts/un-solo-foil-per-entrambe-le-mura-lidea-di-cafar-canting-foil-arm-system-che-apr/1792842889513455/"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "Nautica",
+      "country": "IT",
+      "language": "it",
+      "type": {
+        "it": "Rivista di nautica",
+        "en": "Boating magazine"
+      },
+      "title": "CAFAR, un solo foil per tutte e due le mure: il simulatore è aperto a tutti",
+      "summary": {
+        "it": "La rivista italiana di nautica dedica un articolo a CAFAR, basato sul comunicato: il foil singolo che passa da un lato all’altro della barca, il simulatore gratuito costruito sul Mini 6.50 e i commenti di Francesco Belvisi e Ruggero Tita.",
+        "en": "The Italian boating magazine runs an article on CAFAR, based on the press release: the single foil that moves from one side of the boat to the other, the free simulator built on the Mini 6.50, and comments from Francesco Belvisi and Ruggero Tita."
+      },
+      "quote": "Un braccio basculante a doppia articolazione porta lo stesso foil dalla parte sottovento a ogni virata o abbattuta",
+      "url": "https://nautica.it/barche/project-e-design-nautico/cafar-un-solo-foil-per-tutte-e-due-le-mure-il-simulatore-e-aperto-a-tutti/"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "Żeglarski.info",
+      "country": "PL",
+      "language": "pl",
+      "type": {
+        "it": "Portale di vela",
+        "en": "Sailing portal"
+      },
+      "title": "Jeden foil zamiast dwóch. Symulator CAFAR pozwala sprawdzić pomysł na wirtualnym Mini 6.50",
+      "summary": {
+        "it": "Il portale polacco di vela presenta CAFAR in un articolo basato sul comunicato: come funziona il foil singolo, cosa si può provare nel simulatore gratuito e i prossimi passi, con le prove in acqua ancora da fare.",
+        "en": "The Polish sailing portal presents CAFAR in an article based on the press release: how the single foil works, what can be tested in the free simulator, and the next steps, with on-water trials still to come."
+      },
+      "quote": "CAFAR to opatentowany system, w którym jeden foil przechodzi z burty na burtę przy każdej zmianie halsu.",
+      "url": "https://zeglarski.info/artykuly/cafar-jeden-foil-symulator-mini-650/"
+    },
+    {
+      "date": "2026-12-22",
+      "outlet": "SAIL INN PRO",
+      "country": "ES",
+      "language": "es",
+      "type": {
+        "it": "Newsletter di innovazione nautica",
+        "en": "Marine innovation newsletter"
+      },
+      "title": "SAIL INN PRO #63 – Un solo foil para navegar en ambas amuras",
+      "summary": {
+        "it": "La newsletter spagnola sull’innovazione nautica segnala CAFAR tra le notizie della settimana: il foil singolo usato su entrambe le mura e il simulatore online gratuito basato su un Mini 6.50 virtuale.",
+        "en": "The Spanish marine innovation newsletter features CAFAR among its news of the week: the single foil used on both tacks and the free online simulator based on a virtual Mini 6.50."
+      },
+      "quote": "permite utilizar un único foil en ambas amuras, desplazándolo de un costado al otro del barco",
+      "url": "https://sailinnpro.substack.com/p/sail-inn-pro-63"
     }
   ]
 }
