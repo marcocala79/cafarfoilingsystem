@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "releases": [
     {
       "date": "2026-12-17",
@@ -187,6 +187,38 @@
       },
       "quote": "permite utilizar un único foil en ambas amuras, desplazándolo de un costado al otro del barco",
       "url": "https://sailinnpro.substack.com/p/sail-inn-pro-63"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "Nautica",
+      "country": "IT",
+      "language": "it",
+      "type": {
+        "it": "Post LinkedIn",
+        "en": "LinkedIn post"
+      },
+      "title": "E se bastasse un solo foil per volare su entrambe le mure?",
+      "summary": {
+        "it": "La rivista Nautica rilancia sulla propria pagina LinkedIn l’articolo dedicato a CAFAR e al simulatore gratuito costruito sul Mini 6.50.",
+        "en": "Nautica magazine shares its article on CAFAR and the free simulator built on the Mini 6.50 on its LinkedIn page."
+      },
+      "url": "https://it.linkedin.com/posts/nautica-editrice_cafar-activity-7541538351607222272-xNOx"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "Nautica",
+      "country": "IT",
+      "language": "it",
+      "type": {
+        "it": "Post Instagram",
+        "en": "Instagram post"
+      },
+      "title": "E se bastasse un solo foil per volare su entrambe le mure?",
+      "summary": {
+        "it": "La rivista Nautica rilancia sul proprio profilo Instagram l’articolo dedicato a CAFAR e al simulatore gratuito costruito sul Mini 6.50.",
+        "en": "Nautica magazine shares its article on CAFAR and the free simulator built on the Mini 6.50 on its Instagram profile."
+      },
+      "url": "https://www.instagram.com/p/DhTCwk3wrO9/"
     }
   ]
 }
