@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "releases": [
     {
       "date": "2026-12-17",
@@ -219,6 +219,22 @@
         "en": "Nautica magazine shares its article on CAFAR and the free simulator built on the Mini 6.50 on its Instagram profile."
       },
       "url": "https://www.instagram.com/p/DhTCwk3wrO9/"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "Nautica",
+      "country": "IT",
+      "language": "it",
+      "type": {
+        "it": "Post Facebook",
+        "en": "Facebook post"
+      },
+      "title": "E se bastasse un solo foil per volare su entrambe le mure?",
+      "summary": {
+        "it": "La rivista Nautica rilancia sulla propria pagina Facebook l’articolo dedicato a CAFAR e al simulatore gratuito costruito sul Mini 6.50.",
+        "en": "Nautica magazine shares its article on CAFAR and the free simulator built on the Mini 6.50 on its Facebook page."
+      },
+      "url": "https://www.facebook.com/Nautica.it/posts/e-se-bastasse-un-solo-foil-per-volare-su-entrambe-le-mure-nasce-cafar-canting-fo/1854403910025383/"
     }
   ]
 }
